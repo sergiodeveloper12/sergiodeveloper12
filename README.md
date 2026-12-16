@@ -1,12 +1,13 @@
 <div align="center">
 
-# Olá, eu sou o Sergio Adriano Faria 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Sergio%20Adriano%20Faria&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Infraestrutura%20%7C%20Observabilidade%20%7C%20Cloud%20%26%20Ciberseguran%C3%A7a&descAlignY=58&descSize=16"/>
 
-### Analista de Infraestrutura | Observabilidade | Cloud & Cibersegurança
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Analista+de+Infraestrutura;Observabilidade+e+resposta+a+incidentes;AWS+Certified+Cloud+Practitioner;Pesquisando+o+fator+humano+em+ciberseguran%C3%A7a;Nunca+%C3%A9+tarde+para+aprender"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergiofariati/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:serginhophn@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/serginhofaria/)
+![Visitas](https://komarev.com/ghpvc/?username=sergiodeveloper12&label=Visitas+ao+perfil&color=38bdf8&style=for-the-badge)
 
 </div>
 
@@ -21,7 +22,8 @@
 - 🔭 Ambientes críticos, observabilidade e resposta a incidentes em NOC
 - 🌱 Estudando cibersegurança, psicologia na era digital e ciências sociais
 - 🏅 8 certificações em 2026, incluindo AWS Cloud Practitioner
-- 🔬 Pesquisando fator humano em cibersegurança
+- 🔬 Pesquisando fator humano, confiança e exposição digital
+- 💬 Pergunte-me sobre cloud, monitoramento, LGPD e engenharia social
 - ⚡ Nunca é tarde para aprender
 
 </td>
@@ -78,10 +80,12 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sergiodeveloper12&show_icons=true&theme=tokyonight&locale=pt-br"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sergiodeveloper12&layout=compact&theme=tokyonight&locale=pt-br"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sergiodeveloper12&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sergiodeveloper12&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sergiodeveloper12&theme=tokyonight&locale=pt_BR"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sergiodeveloper12&theme=tokyonight&locale=pt_BR&hide_border=true"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sergiodeveloper12&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -90,5 +94,7 @@
 <div align="center">
 
 *"Nunca é tarde para aprender."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer"/>
 
 </div>
