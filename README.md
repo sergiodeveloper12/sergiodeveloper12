@@ -12,21 +12,22 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🔭 Trabalho com **ambientes críticos, observabilidade e resposta a incidentes** em NOC
-- 🌱 Estudando **cibersegurança, psicologia na era digital e ciências sociais**
-- 🎓 Pós-graduado em **Perícia Cibernética** e cursando **MBA em Cibersegurança**
-- 🏅 **8 certificações em 2026**, incluindo AWS Certified Cloud Practitioner
-- 🔬 Pesquisando **fator humano em cibersegurança** e confiança no ambiente digital
-- 💬 Pergunte-me sobre **cloud, monitoramento, LGPD e engenharia social**
-- ⚡ Curiosidade: acredito que **nunca é tarde para aprender**
+### 👨‍💻 Sobre mim
 
----
+- 🔭 Ambientes críticos, observabilidade e resposta a incidentes em NOC
+- 🌱 Estudando cibersegurança, psicologia na era digital e ciências sociais
+- 🏅 8 certificações em 2026, incluindo AWS Cloud Practitioner
+- 🔬 Pesquisando fator humano em cibersegurança
+- ⚡ Nunca é tarde para aprender
 
-## 🛠️ Tecnologias e ferramentas
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+### 🛠️ Tecnologias
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -39,31 +40,37 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🏅 Certificações
 
-## 🏅 Certificações
+- ☁️ AWS Certified Cloud Practitioner
+- ☁️ Magalu Cloud Certified: Fundamentos
+- 🛡️ IBSEC — Segurança em Nuvem na Era da IA
+- 🛡️ IBSEC — Fundamentos em Cibersegurança na Era da IA
+- 🛡️ IBSEC — Boas Práticas de Cibersegurança na Era da IA
+- 🔍 COFPS — Hack & Fix
+- 🔐 Cybersecurity Fundamentals — IBM
+- 📊 Google Security Operations - Deep Dive
 
-- ☁️ **AWS Certified Cloud Practitioner**
-- ☁️ **Magalu Cloud Certified: Fundamentos**
-- 🛡️ **IBSEC** — Segurança em Nuvem na Era da IA
-- 🛡️ **IBSEC** — Fundamentos em Cibersegurança na Era da IA
-- 🛡️ **IBSEC** — Boas Práticas de Cibersegurança (Cybersecurity Awareness) na Era da IA
-- 🔍 **COFPS** — Certified Online Fraud Prevention Specialist (Hack & Fix)
-- 🔐 **Cybersecurity Fundamentals** — IBM
-- 📊 **Google Security Operations - Deep Dive** — Google
+</td>
+<td width="50%" valign="top">
 
----
+### 🎓 Formação
 
-## 🎓 Formação
+- 🎓 Perícia Cibernética — FACPRISMA
+- 🎓 MBA em Cibersegurança — FAMEF (em andamento)
+- 🎓 Psicologia na Era Digital (em andamento)
+- 🎓 Ciências Sociais (em andamento)
+- 🎓 Gestão da Tecnologia da Informação
+- 🎓 Técnico em Informática para Internet — IF Sudeste MG (em andamento)
 
-- 🎓 Pós-graduação em **Perícia Cibernética** — FACPRISMA
-- 🎓 MBA em **Cibersegurança** — FAMEF (em andamento)
-- 🎓 Pós-graduação em **Psicologia na Era Digital** (em andamento)
-- 🎓 Pós-graduação em **Ciências Sociais** (em andamento)
-- 🎓 Graduação em **Gestão da Tecnologia da Informação**
-- 🎓 Técnico em **Informática para Internet** — IF Sudeste MG (em andamento)
+</td>
+</tr>
+</table>
 
 ---
 
@@ -71,11 +78,10 @@
 
 <div align="center">
 
-![Estatísticas do Sergio](https://github-readme-stats.vercel.app/api?username=sergiodeveloper12&show_icons=true&theme=tokyonight&locale=pt-br)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sergiodeveloper12&show_icons=true&theme=tokyonight&locale=pt-br"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sergiodeveloper12&layout=compact&theme=tokyonight&locale=pt-br"/>
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=sergiodeveloper12&layout=compact&theme=tokyonight&locale=pt-br)
-
-![Sequência de contribuições](https://github-readme-streak-stats.herokuapp.com/?user=sergiodeveloper12&theme=tokyonight&locale=pt_BR)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sergiodeveloper12&theme=tokyonight&locale=pt_BR"/>
 
 </div>
 
