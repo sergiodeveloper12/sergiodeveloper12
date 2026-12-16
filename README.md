@@ -1,54 +1,55 @@
-![banner](./github-banner-sergio.svg)
+# Olá, eu sou o Sergio Adriano Faria 👋
 
-</div>
-<div> <hr></div></div>
+Analista de Infraestrutura em São Paulo, trabalhando com ambientes críticos, observabilidade e resposta a incidentes. Acredito que nunca é tarde para aprender — e sigo estudando todos os dias.
 
-![Banner do perfil](ChatGPT%20Image%2011%20de%20set.%20de%202026%2C%2019_35_38.png)
-<br>
-<hr>
+## 🔭 O que eu faço
 
-<p align="center">
-  <img src="Gemini_Generated_Image_w2l2clw2l2clw2l2.jpeg" alt="Banner do perfil">
-</p>
-<hr>
-<p align="center">
-  <img src="Gemini_Generated_Image_fpchubfpchubfpch.jpeg" alt="Banner do perfil">
-</p>
-<hr>
- <p align="center">
-  <img src="Gemini_Generated_Image_r520g0r520g0r520.jpeg" alt="Banner do perfil">
-</p>
+- Monitoramento e observabilidade de sistemas críticos (Zabbix, Grafana, Dynatrace, Control-M)
+- Análise e resposta a incidentes em ambiente de NOC
+- Automação com Bash/Shell Script e Python
+- Cloud e segurança da informação
 
----
+## 🎓 Formação
 
-# Conecte-se comigo
-<p align="center">
+- Pós-graduado em Perícia Cibernética (FACPRISMA)
+- MBA em Cibersegurança (FAMEF) — em andamento
+- Pós-graduações em Psicologia na Era Digital e Ciências Sociais — em andamento
+- Graduação em Gestão da Tecnologia da Informação
+- Técnico em Informática para Internet (IF Sudeste MG) — em andamento
 
-<a href="mailto:serginhophn@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+## 🏅 Certificações (2026)
 
-<a href="https://www.linkedin.com/in/sergiofariati/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+- AWS Certified Cloud Practitioner
+- Magalu Cloud Certified: Fundamentos
+- IBSEC — Segurança em Nuvem na Era da IA
+- IBSEC — Fundamentos em Cibersegurança na Era da IA
+- IBSEC — Boas Práticas de Cibersegurança (Cybersecurity Awareness) na Era da IA
+- Certified Online Fraud Prevention Specialist (COFPS) — Hack & Fix
+- Cybersecurity Fundamentals — IBM
+- Google Security Operations - Deep Dive — Google
 
-</p>
+## 🛠️ Tecnologias
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+## 🔬 Interesses de pesquisa
 
----
+Fator humano em cibersegurança, confiança e exposição no ambiente digital, engenharia social e fraudes relacionais — a ponte entre tecnologia, psicologia e sociedade.
 
-<p align="center">
-  <img src="ChatGPT%20Image%2011%20de%20set.%20de%202026%2C%2020_46_54.png" alt="Banner do perfil">
-</p>
-</p>
+## 📫 Conecte-se comigo
 
----
-<p align="center">
-  <img src="ChatGPT%20Image%2011%20de%20set.%20de%202026%2C%2020_55_03.png" alt="Banner do perfil">
-</p>
------
 <p>
-<p align="center">
-  <img src="ChatGPT%20Image%2011%20de%20set.%20de%202026%2C%2021_01_10.png" alt="Banner do perfil">
+  <a href="https://www.linkedin.com/in/sergiofariati/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:serginhophn@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
